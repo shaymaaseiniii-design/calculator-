@@ -1,0 +1,68 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #f5f3ff;
+  font-family: Arial;
+}
+
+.calculator {
+  width: 300px;
+  padding: 20px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  font-size: 24px;
+  text-align: right;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.buttons {
+  display: grid;              /* 🔥 أهم سطر */
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* أرقام */
+.num {
+  background: #ff69b4;
+  color: white;
+}
+
+/* عمليات */
+.op {
+  background: #ffd60a;
+  color: black;
+}
+
+/* الصفر */
+.zero {
+  grid-column: span 2;
+}body.dark {
+  background: #111;
+}
+
+body.dark .calculator {
+  background: #222;
+}
+
+body.dark #display {
+  background: #111;
+  color: white;
+}
